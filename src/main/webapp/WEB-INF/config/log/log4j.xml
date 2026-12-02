@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE log4j:configuration SYSTEM "log4j.dtd" [
          <!ENTITY mmlevel  "org.mmbase.util.logging.log4j.Log4jLevel" >
-         <!ENTITY logdir   "${catalina.base}/logs/tmf_" >
+         <!ENTITY logdir   "${catalina.base}/logs/tmf2_" >
 ]>
 
 <!-- 
