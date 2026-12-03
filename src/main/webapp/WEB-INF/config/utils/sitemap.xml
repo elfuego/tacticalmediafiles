@@ -10,13 +10,12 @@
 
   <url changefreq="daily" priority="1.0">/</url>
 
-  <!-- content: articles, events and campaigns (all extend 'content') -->
-  <nodes type="content" page="content" lastmodified="created" changefreq="monthly" priority="0.8">
+  <nodes type="content" page="content" changefreq="monthly" priority="0.8">
     <frameworkparam name="component">tmf</frameworkparam>
     <frameworkparam name="n" node="true" />
   </nodes>
 
-  <nodes type="collection" page="content" lastmodified="created" changefreq="monthly" priority="0.7">
+  <nodes type="collection" page="content" changefreq="monthly" priority="0.7">
     <frameworkparam name="component">tmf</frameworkparam>
     <frameworkparam name="n" node="true" />
   </nodes>
@@ -26,10 +25,10 @@
     <frameworkparam name="n" node="true" />
   </nodes>
 
-  <!-- the videos in their own file(s) -->
+  <!-- videos in their own file(s) -->
   <break />
 
-  <nodes type="video" page="media" lastmodified="created" changefreq="monthly" priority="0.9">
+  <nodes type="video" page="media" changefreq="monthly" priority="0.9">
     <frameworkparam name="component">tmf</frameworkparam>
     <frameworkparam name="n" node="true" />
   </nodes>
