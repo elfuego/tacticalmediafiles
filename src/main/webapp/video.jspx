@@ -34,8 +34,8 @@
           <c:set var="keywords"><mm:field name="keyword" /><mm:first inverse="true">, </mm:first>${keywords}</c:set>
         </mm:relatednodes>
       </mm:relatednodescontainer>
-      <mm:import id="meta_description"><mm:field name="description" escape="wrapper,text/html/attribute" /></mm:import>
-      <c:if test="${!empty meta_description}"><meta name="description" content="${mm:escape('text/html/attribute',meta_description)}" /></c:if>
+      <mm:import id="meta_description"><mm:field name="description" escape="tagstripper,text/html/attribute" /></mm:import>
+      <c:if test="${!empty meta_description}"><meta name="description" content="${meta_description}" /></c:if>
       <c:if test="${!empty keywords}">
          <meta name="keywords" content="${keywords}" />
       </c:if>
