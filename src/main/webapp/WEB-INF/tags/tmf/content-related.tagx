@@ -19,7 +19,10 @@
       <mm:param name="ellipsis" value="..." />
     </mm:escaper>
       
+    <mm:nodeinfo type="type" id="content_related_type" write="false" />
+
     <!-- campaign -->
+    <c:if test="${content_related_type eq 'article' or content_related_type eq 'event' or content_related_type eq 'person' or content_related_type eq 'video'}">
     <mm:relatednodescontainer role="related" type="campaign" searchdirs="source">
       <mm:size>
         <mm:isgreaterthan value="0">
@@ -45,8 +48,10 @@
         </mm:isgreaterthan>
       </mm:size>
     </mm:relatednodescontainer>
+    </c:if>
 
     <!-- campaign: posrel -->
+    <c:if test="${content_related_type eq 'picture'}">
     <mm:relatednodescontainer role="posrel" type="campaign" searchdirs="source">
       <mm:size>
         <mm:isgreaterthan value="0">
@@ -72,8 +77,10 @@
         </mm:isgreaterthan>
       </mm:size>
     </mm:relatednodescontainer>
-    
+    </c:if>
+
     <!-- event -->
+    <c:if test="${content_related_type eq 'picture'}">
     <mm:relatednodescontainer role="posrel" type="event" searchdirs="source">
       <mm:size>
         <mm:isgreaterthan value="0">
@@ -101,8 +108,10 @@
         </mm:isgreaterthan>
       </mm:size>
     </mm:relatednodescontainer>
-    
+    </c:if>
+
     <!-- event -->
+    <c:if test="${content_related_type eq 'article' or content_related_type eq 'person' or content_related_type eq 'video'}">
     <mm:relatednodescontainer role="related" type="event" searchdirs="source">
       <mm:size>
         <mm:isgreaterthan value="0">
@@ -130,8 +139,10 @@
         </mm:isgreaterthan>
       </mm:size>
     </mm:relatednodescontainer>
+    </c:if>
 
     <!-- articles: posrel -->
+    <c:if test="${content_related_type eq 'picture'}">
     <mm:relatednodescontainer role="posrel" type="article" searchdirs="source">
       <mm:size>
         <mm:isgreaterthan value="0">
@@ -159,8 +170,10 @@
         </mm:isgreaterthan>
       </mm:size>
     </mm:relatednodescontainer>
-    
+    </c:if>
+
     <!-- articles: author -->
+    <c:if test="${content_related_type eq 'person'}">
     <mm:relatednodescontainer role="author" type="article" searchdirs="source">
       <mm:size>
         <mm:isgreaterthan value="0">
@@ -188,8 +201,10 @@
         </mm:isgreaterthan>
       </mm:size>
     </mm:relatednodescontainer>
+    </c:if>
 
     <!-- articles: related -->
+    <c:if test="${content_related_type eq 'person' or content_related_type eq 'article' or content_related_type eq 'event' or content_related_type eq 'campaign'}">
     <mm:relatednodescontainer role="related" type="article" searchdirs="destination">
       <mm:size>
         <mm:isgreaterthan value="0">
@@ -217,8 +232,10 @@
         </mm:isgreaterthan>
       </mm:size>
     </mm:relatednodescontainer>
-        
+    </c:if>
+
     <!-- url -->
+    <c:if test="${content_related_type eq 'person' or content_related_type eq 'content' or content_related_type eq 'article' or content_related_type eq 'event' or content_related_type eq 'campaign'}">
     <mm:relatednodescontainer role="related" type="url" searchdirs="destination">
       <mm:size>
         <mm:isgreaterthan value="0">
@@ -242,8 +259,10 @@
         </mm:isgreaterthan>
       </mm:size>
     </mm:relatednodescontainer>
+    </c:if>
 
     <!-- files -->
+    <c:if test="${content_related_type eq 'person' or content_related_type eq 'video' or content_related_type eq 'content' or content_related_type eq 'article' or content_related_type eq 'event' or content_related_type eq 'campaign'}">
     <mm:relatednodescontainer role="related" type="file" searchdirs="destination">
       <mm:size>
         <mm:isgreaterthan value="0">
@@ -267,8 +286,10 @@
         </mm:isgreaterthan>
       </mm:size>
     </mm:relatednodescontainer>
+    </c:if>
 
     <!-- video -->
+    <c:if test="${content_related_type eq 'person' or content_related_type eq 'content' or content_related_type eq 'article' or content_related_type eq 'event' or content_related_type eq 'campaign'}">
     <mm:relatednodescontainer role="related" type="video" searchdirs="destination">
       <mm:size>
         <mm:isgreaterthan value="0">
@@ -304,9 +325,10 @@
         </mm:isgreaterthan>
       </mm:size>
     </mm:relatednodescontainer>
+    </c:if>
 
-    <mm:nodeinfo type="type" id="content_related_type" write="false" />
-    <mm:compare referid="content_related_type" value="picture" inverse="true">
+    <!-- picture: a picture has no posrel to other pictures -->
+    <c:if test="${content_related_type ne 'picture'}">
       <mm:relatednodescontainer path="posrel,picture">
         <mm:size>
           <mm:isgreaterthan value="0">
@@ -336,6 +358,6 @@
           </mm:isgreaterthan>
         </mm:size>
       </mm:relatednodescontainer>
-    </mm:compare>
+    </c:if>
 
 </jsp:root>
