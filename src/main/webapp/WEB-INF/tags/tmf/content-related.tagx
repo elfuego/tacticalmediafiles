@@ -305,35 +305,37 @@
       </mm:size>
     </mm:relatednodescontainer>
 
-    <!-- picture -->
-    <mm:relatednodescontainer path="posrel,picture">
-      <mm:size>
-        <mm:isgreaterthan value="0">
-          <div class="content-related row" id="images">
-            <div class="col-md-10 col-md-offset-2"> 
-              <h4 class="content-related__title __images">Images</h4>
+    <mm:nodeinfo type="type" id="content_related_type" write="false" />
+    <mm:compare referid="content_related_type" value="picture" inverse="true">
+      <mm:relatednodescontainer path="posrel,picture">
+        <mm:size>
+          <mm:isgreaterthan value="0">
+            <div class="content-related row" id="images">
+              <div class="col-md-10 col-md-offset-2"> 
+                <h4 class="content-related__title __images">Images</h4>
+              </div>
             </div>
-          </div>
-          <div class="content-related row">
-            <div class="col-md-11 col-md-offset-1">
-              <ul class="content-related__list __images">
-              <mm:sortorder field="posrel.pos" />
-              <mm:relatednodes>		
-                <mm:link page="/picture" referids="_node@pic">
-                  <mm:import id="image" reset="true"><mm:image mode="url" width="200" height="150" /></mm:import>
-                  <li>
-                    <a href="${_}" class="content-related__image">
-                      <div class="content-related__image-bg" style="background-image:url(${image})"><!-- empty --></div>
-                      <span><mm:field name="title" /></span>
-                    </a>
-                  </li>
-                </mm:link>
-              </mm:relatednodes>
-              </ul>
+            <div class="content-related row">
+              <div class="col-md-11 col-md-offset-1">
+                <ul class="content-related__list __images">
+                <mm:sortorder field="posrel.pos" />
+                <mm:relatednodes>		
+                  <mm:link page="/picture" referids="_node@pic">
+                    <mm:import id="image" reset="true"><mm:image mode="url" width="200" height="150" /></mm:import>
+                    <li>
+                      <a href="${_}" class="content-related__image">
+                        <div class="content-related__image-bg" style="background-image:url(${image})"><!-- empty --></div>
+                        <span><mm:field name="title" /></span>
+                      </a>
+                    </li>
+                  </mm:link>
+                </mm:relatednodes>
+                </ul>
+              </div>
             </div>
-          </div>
-        </mm:isgreaterthan>
-      </mm:size>
-    </mm:relatednodescontainer>
-    
+          </mm:isgreaterthan>
+        </mm:size>
+      </mm:relatednodescontainer>
+    </mm:compare>
+
 </jsp:root>
