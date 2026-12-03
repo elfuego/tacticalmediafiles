@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Configuration of /sitemap.xml and /robots.txt, see org.mmbase.sitemap.SitemapConfig.
+
+    Only nodes the anonymous cloud may read are listed. The urls are made by the framework, the
+    same way <mm:link> makes them: tmf's ContentUrlConverter and MediaUrlConverter take the node
+    as the framework parameter 'n'.
+-->
+<sitemap baseurl="https://www.tacticalmediafiles.net" ttl="86400">
+
+  <url changefreq="daily" priority="1.0">/</url>
+
+  <!-- content: articles, events and campaigns (all extend 'content') -->
+  <nodes type="content" page="content" lastmodified="created" changefreq="monthly" priority="0.8">
+    <frameworkparam name="component">tmf</frameworkparam>
+    <frameworkparam name="n" node="true" />
+  </nodes>
+
+  <nodes type="collection" page="content" lastmodified="created" changefreq="monthly" priority="0.7">
+    <frameworkparam name="component">tmf</frameworkparam>
+    <frameworkparam name="n" node="true" />
+  </nodes>
+
+  <nodes type="person" page="content" changefreq="yearly" priority="0.4">
+    <frameworkparam name="component">tmf</frameworkparam>
+    <frameworkparam name="n" node="true" />
+  </nodes>
+
+  <!-- the videos in their own file(s) -->
+  <break />
+
+  <nodes type="video" page="media" lastmodified="created" changefreq="monthly" priority="0.9">
+    <frameworkparam name="component">tmf</frameworkparam>
+    <frameworkparam name="n" node="true" />
+  </nodes>
+
+  <robots>
+    <text>
+      User-agent: *
+      Disallow: /edit/
+    </text>
+  </robots>
+
+</sitemap>
