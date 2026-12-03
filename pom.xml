@@ -16,11 +16,10 @@
      <mmbase.version.number>1.9</mmbase.version.number>
      <mmbase.version.postfix>-SNAPSHOT</mmbase.version.postfix>
 
-    <!-- MMBase 1.9 -->
     <mmbase.version>${mmbase.version.number}${mmbase.version.postfix}</mmbase.version>
     <mmbase.streams.version>${mmbase.version}</mmbase.streams.version>
-    <!-- sitemap is not yet in a release (branch 'sitemap' of mmbase), so everything is a snapshot, like openbeelden -->
     <mmbase.sitemap.version>${mmbase.version}</mmbase.sitemap.version>
+
     <base.version>${mmbase.version}</base.version>
     <mmbase.base-webapp.version>${base.version}</mmbase.base-webapp.version>
 
