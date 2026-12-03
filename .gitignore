@@ -11,6 +11,8 @@ src/main/webapp/WEB-INF/config/applications
 *.iml
 *.sublime-project
 *.sublime-workspace
+.vscode
+
 # frontend stuff
 frontend/node_modules
 frontend/public/*
