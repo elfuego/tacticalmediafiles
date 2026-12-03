@@ -22,309 +22,295 @@
     <mm:nodeinfo type="type" id="content_related_type" write="false" />
 
     <!-- campaign -->
-    <c:if test="${content_related_type eq 'article' or content_related_type eq 'event' or content_related_type eq 'person' or content_related_type eq 'video'}">
-    <mm:relatednodescontainer role="related" type="campaign" searchdirs="source">
-      <mm:size>
-        <mm:isgreaterthan value="0">
-          <div class="content-related row" id="campaigns">
-            <div class="col-md-2"><!-- empty --></div>
-            <div class="col-md-8">
-              <h4 class="content-related__title">Campaigns</h4>
-              <ul class="content-related__list __campaigns">
-              <mm:relatednodes>
-                <li>
-                  <mm:link page="content">
-                    <mm:frameworkparam name="component">tmf</mm:frameworkparam>
-                    <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
-                    <a href="${_}"><mm:field name="title" /></a>
-                    <mm:field name="subtitle"><mm:isnotempty><span class="content-related__link-description"><mm:write /></span></mm:isnotempty></mm:field>
-                  </mm:link>
-                </li>
-              </mm:relatednodes>
-              </ul>
+    <c:if test="${content_related_type ne 'campaign'}">
+      <mm:relatednodescontainer role="related" type="campaign" searchdirs="source">
+        <mm:size>
+          <mm:isgreaterthan value="0">
+            <div class="content-related row" id="campaigns">
+              <div class="col-md-2"><!-- empty --></div>
+              <div class="col-md-8">
+                <h4 class="content-related__title">Campaigns</h4>
+                <ul class="content-related__list __campaigns">
+                <mm:relatednodes>
+                  <li>
+                    <mm:link page="content">
+                      <mm:frameworkparam name="component">tmf</mm:frameworkparam>
+                      <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
+                      <a href="${_}"><mm:field name="title" /></a>
+                      <mm:field name="subtitle"><mm:isnotempty><span class="content-related__link-description"><mm:write /></span></mm:isnotempty></mm:field>
+                    </mm:link>
+                  </li>
+                </mm:relatednodes>
+                </ul>
+              </div>
+              <div class="col-md-2"><!-- empty --></div>
             </div>
-            <div class="col-md-2"><!-- empty --></div>
-          </div>
-        </mm:isgreaterthan>
-      </mm:size>
-    </mm:relatednodescontainer>
-    </c:if>
+          </mm:isgreaterthan>
+        </mm:size>
+      </mm:relatednodescontainer>
 
-    <!-- campaign: posrel -->
-    <c:if test="${content_related_type eq 'picture'}">
-    <mm:relatednodescontainer role="posrel" type="campaign" searchdirs="source">
-      <mm:size>
-        <mm:isgreaterthan value="0">
-          <div class="content-related row" id="campaigns">
-            <div class="col-md-2"><!-- empty --></div>
-            <div class="col-md-8">
-              <h4 class="content-related__title">Campaigns</h4>
-              <ul class="content-related__list __campaigns">
-              <mm:relatednodes>
-                <li>
-                  <mm:link page="content">
-                    <mm:frameworkparam name="component">tmf</mm:frameworkparam>
-                    <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
-                    <a href="${_}"><mm:field name="title" /></a>
-                    <mm:field name="subtitle"><mm:isnotempty><span class="content-related__link-description"><mm:write /></span></mm:isnotempty></mm:field>
-                  </mm:link>
-                </li>
-              </mm:relatednodes>
-              </ul>
+      <mm:relatednodescontainer role="posrel" type="campaign" searchdirs="source">
+        <mm:size>
+          <mm:isgreaterthan value="0">
+            <div class="content-related row" id="campaigns">
+              <div class="col-md-2"><!-- empty --></div>
+              <div class="col-md-8">
+                <h4 class="content-related__title">Campaigns</h4>
+                <ul class="content-related__list __campaigns">
+                <mm:relatednodes>
+                  <li>
+                    <mm:link page="content">
+                      <mm:frameworkparam name="component">tmf</mm:frameworkparam>
+                      <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
+                      <a href="${_}"><mm:field name="title" /></a>
+                      <mm:field name="subtitle"><mm:isnotempty><span class="content-related__link-description"><mm:write /></span></mm:isnotempty></mm:field>
+                    </mm:link>
+                  </li>
+                </mm:relatednodes>
+                </ul>
+              </div>
+              <div class="col-md-2"><!-- empty --></div>
             </div>
-            <div class="col-md-2"><!-- empty --></div>
-          </div>
-        </mm:isgreaterthan>
-      </mm:size>
-    </mm:relatednodescontainer>
+          </mm:isgreaterthan>
+        </mm:size>
+      </mm:relatednodescontainer>
     </c:if>
 
     <!-- event -->
-    <c:if test="${content_related_type eq 'picture'}">
-    <mm:relatednodescontainer role="posrel" type="event" searchdirs="source">
-      <mm:size>
-        <mm:isgreaterthan value="0">
-          <div class="content-related row" id="events">
-            <div class="col-md-2"><!-- empty --></div>
-            <div class="col-md-8">
-              <h4 class="content-related__title">Events</h4>
-              <ul class="content-related__list __events">
-              <mm:relatednodes>
-                <li>
-                  <mm:link page="content">
-                    <mm:frameworkparam name="component">tmf</mm:frameworkparam>
-                    <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
-                    <a href="${_}"><mm:field name="title" /></a>
-                    <mm:field name="intro">
-                      <mm:isnotempty><span class="content-related__link-description"><mm:write escape="tagstripper, wrap_intro" /></span></mm:isnotempty>
-                    </mm:field>
-                  </mm:link>
-                </li>
-              </mm:relatednodes>
-              </ul>
+    <c:if test="${content_related_type ne 'event'}">
+      <mm:relatednodescontainer role="posrel" type="event" searchdirs="source">
+        <mm:size>
+          <mm:isgreaterthan value="0">
+            <div class="content-related row" id="events">
+              <div class="col-md-2"><!-- empty --></div>
+              <div class="col-md-8">
+                <h4 class="content-related__title">Events</h4>
+                <ul class="content-related__list __events">
+                <mm:relatednodes>
+                  <li>
+                    <mm:link page="content">
+                      <mm:frameworkparam name="component">tmf</mm:frameworkparam>
+                      <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
+                      <a href="${_}"><mm:field name="title" /></a>
+                      <mm:field name="intro">
+                        <mm:isnotempty><span class="content-related__link-description"><mm:write escape="tagstripper, wrap_intro" /></span></mm:isnotempty>
+                      </mm:field>
+                    </mm:link>
+                  </li>
+                </mm:relatednodes>
+                </ul>
+              </div>
+              <div class="col-md-2"><!-- empty --></div>
             </div>
-            <div class="col-md-2"><!-- empty --></div>
-          </div>
-        </mm:isgreaterthan>
-      </mm:size>
-    </mm:relatednodescontainer>
-    </c:if>
+          </mm:isgreaterthan>
+        </mm:size>
+      </mm:relatednodescontainer>
 
-    <!-- event -->
-    <c:if test="${content_related_type eq 'article' or content_related_type eq 'person' or content_related_type eq 'video'}">
-    <mm:relatednodescontainer role="related" type="event" searchdirs="source">
-      <mm:size>
-        <mm:isgreaterthan value="0">
-          <div class="content-related row" id="events">
-            <div class="col-md-2"><!-- empty --></div>
-            <div class="col-md-8">
-              <h4 class="content-related__title">Events</h4>
-              <ul class="content-related__list __events">
-              <mm:relatednodes>
-                <li>
-                  <mm:link page="content">
-                    <mm:frameworkparam name="component">tmf</mm:frameworkparam>
-                    <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
-                    <a href="${_}"><mm:field name="title" /></a>
-                    <mm:field name="intro">
-                      <mm:isnotempty><span class="content-related__link-description"><mm:write escape="tagstripper, wrap_intro" /></span></mm:isnotempty>
-                    </mm:field>
-                  </mm:link>
-                </li>
-              </mm:relatednodes>
-              </ul>
+      <mm:relatednodescontainer role="related" type="event" searchdirs="source">
+        <mm:size>
+          <mm:isgreaterthan value="0">
+            <div class="content-related row" id="events">
+              <div class="col-md-2"><!-- empty --></div>
+              <div class="col-md-8">
+                <h4 class="content-related__title">Events</h4>
+                <ul class="content-related__list __events">
+                <mm:relatednodes>
+                  <li>
+                    <mm:link page="content">
+                      <mm:frameworkparam name="component">tmf</mm:frameworkparam>
+                      <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
+                      <a href="${_}"><mm:field name="title" /></a>
+                      <mm:field name="intro">
+                        <mm:isnotempty><span class="content-related__link-description"><mm:write escape="tagstripper, wrap_intro" /></span></mm:isnotempty>
+                      </mm:field>
+                    </mm:link>
+                  </li>
+                </mm:relatednodes>
+                </ul>
+              </div>
+              <div class="col-md-2"><!-- empty --></div>
             </div>
-            <div class="col-md-2"><!-- empty --></div>
-          </div>
-        </mm:isgreaterthan>
-      </mm:size>
-    </mm:relatednodescontainer>
+          </mm:isgreaterthan>
+        </mm:size>
+      </mm:relatednodescontainer>
     </c:if>
 
     <!-- articles: posrel -->
-    <c:if test="${content_related_type eq 'picture'}">
-    <mm:relatednodescontainer role="posrel" type="article" searchdirs="source">
-      <mm:size>
-        <mm:isgreaterthan value="0">
-          <div class="content-related row" id="articles">
-            <div class="col-md-2"><!-- empty --></div>
-            <div class="col-md-8">
-              <h4 class="content-related__title">Articles</h4>
-              <ul class="content-related__list __articles">
-              <mm:relatednodes>
-                <li>
-                  <mm:link page="content">
-                    <mm:frameworkparam name="component">tmf</mm:frameworkparam>
-                    <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
-                    <a href="${_}"><mm:field name="title" /></a>
-                    <mm:field name="intro">
-                      <mm:isnotempty><span class="content-related__link-description"><mm:write escape="tagstripper, wrap_intro" /></span></mm:isnotempty>
-                    </mm:field>
-                  </mm:link>
-                </li>
-              </mm:relatednodes>
-              </ul>
+    <c:if test="${content_related_type ne 'article'}">
+      <mm:relatednodescontainer role="posrel" type="article" searchdirs="source">
+        <mm:size>
+          <mm:isgreaterthan value="0">
+            <div class="content-related row" id="articles">
+              <div class="col-md-2"><!-- empty --></div>
+              <div class="col-md-8">
+                <h4 class="content-related__title">Articles</h4>
+                <ul class="content-related__list __articles">
+                <mm:relatednodes>
+                  <li>
+                    <mm:link page="content">
+                      <mm:frameworkparam name="component">tmf</mm:frameworkparam>
+                      <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
+                      <a href="${_}"><mm:field name="title" /></a>
+                      <mm:field name="intro">
+                        <mm:isnotempty><span class="content-related__link-description"><mm:write escape="tagstripper, wrap_intro" /></span></mm:isnotempty>
+                      </mm:field>
+                    </mm:link>
+                  </li>
+                </mm:relatednodes>
+                </ul>
+              </div>
+              <div class="col-md-2"><!-- empty --></div>
             </div>
-            <div class="col-md-2"><!-- empty --></div>
-          </div>
-        </mm:isgreaterthan>
-      </mm:size>
-    </mm:relatednodescontainer>
-    </c:if>
-
-    <!-- articles: author -->
-    <c:if test="${content_related_type eq 'person'}">
-    <mm:relatednodescontainer role="author" type="article" searchdirs="source">
-      <mm:size>
-        <mm:isgreaterthan value="0">
-          <div class="content-related row" id="articles">
-            <div class="col-md-2"><!-- empty --></div>
-            <div class="col-md-8">
-              <h4 class="content-related__title">Articles</h4>
-              <ul class="content-related__list __articles">
-              <mm:relatednodes>
-                <li>
-                  <mm:link page="content">
-                    <mm:frameworkparam name="component">tmf</mm:frameworkparam>
-                    <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
-                    <a href="${_}"><mm:field name="title" /></a>
-                    <mm:field name="intro">
-                      <mm:isnotempty><span class="content-related__link-description"><mm:write escape="tagstripper, wrap_intro" /></span></mm:isnotempty>
-                    </mm:field>
-                  </mm:link>
-                </li>
-              </mm:relatednodes>
-              </ul>
+          </mm:isgreaterthan>
+        </mm:size>
+      </mm:relatednodescontainer>
+      <mm:relatednodescontainer role="author" type="article" searchdirs="source">
+        <mm:size>
+          <mm:isgreaterthan value="0">
+            <div class="content-related row" id="articles">
+              <div class="col-md-2"><!-- empty --></div>
+              <div class="col-md-8">
+                <h4 class="content-related__title">Articles</h4>
+                <ul class="content-related__list __articles">
+                <mm:relatednodes>
+                  <li>
+                    <mm:link page="content">
+                      <mm:frameworkparam name="component">tmf</mm:frameworkparam>
+                      <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
+                      <a href="${_}"><mm:field name="title" /></a>
+                      <mm:field name="intro">
+                        <mm:isnotempty><span class="content-related__link-description"><mm:write escape="tagstripper, wrap_intro" /></span></mm:isnotempty>
+                      </mm:field>
+                    </mm:link>
+                  </li>
+                </mm:relatednodes>
+                </ul>
+              </div>
+              <div class="col-md-2"><!-- empty --></div>
             </div>
-            <div class="col-md-2"><!-- empty --></div>
-          </div>
-        </mm:isgreaterthan>
-      </mm:size>
-    </mm:relatednodescontainer>
-    </c:if>
-
-    <!-- articles: related -->
-    <c:if test="${content_related_type eq 'person' or content_related_type eq 'article' or content_related_type eq 'event' or content_related_type eq 'campaign'}">
-    <mm:relatednodescontainer role="related" type="article" searchdirs="destination">
-      <mm:size>
-        <mm:isgreaterthan value="0">
-          <div class="content-related row" id="articles">
-            <div class="col-md-2"><!-- empty --></div>
-            <div class="col-md-8">
-              <h4 class="content-related__title">Articles</h4>
-              <ul class="content-related__list __articles">
-              <mm:relatednodes>
-                <li>
-                  <mm:link page="content">
-                    <mm:frameworkparam name="component">tmf</mm:frameworkparam>
-                    <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
-                    <a href="${_}"><mm:field name="title" /></a>
-                    <mm:field name="intro">
-                      <mm:isnotempty><span class="content-related__link-description"><mm:write escape="tagstripper, wrap_intro" /></span></mm:isnotempty>
-                    </mm:field>
-                  </mm:link>
-                </li>
-              </mm:relatednodes>
-              </ul>
+          </mm:isgreaterthan>
+        </mm:size>
+      </mm:relatednodescontainer>
+      <mm:relatednodescontainer role="related" type="article" searchdirs="destination">
+        <mm:size>
+          <mm:isgreaterthan value="0">
+            <div class="content-related row" id="articles">
+              <div class="col-md-2"><!-- empty --></div>
+              <div class="col-md-8">
+                <h4 class="content-related__title">Articles</h4>
+                <ul class="content-related__list __articles">
+                <mm:relatednodes>
+                  <li>
+                    <mm:link page="content">
+                      <mm:frameworkparam name="component">tmf</mm:frameworkparam>
+                      <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
+                      <a href="${_}"><mm:field name="title" /></a>
+                      <mm:field name="intro">
+                        <mm:isnotempty><span class="content-related__link-description"><mm:write escape="tagstripper, wrap_intro" /></span></mm:isnotempty>
+                      </mm:field>
+                    </mm:link>
+                  </li>
+                </mm:relatednodes>
+                </ul>
+              </div>
+              <div class="col-md-2"><!-- empty --></div>
             </div>
-            <div class="col-md-2"><!-- empty --></div>
-          </div>
-        </mm:isgreaterthan>
-      </mm:size>
-    </mm:relatednodescontainer>
+          </mm:isgreaterthan>
+        </mm:size>
+      </mm:relatednodescontainer>
     </c:if>
 
     <!-- url -->
-    <c:if test="${content_related_type eq 'person' or content_related_type eq 'content' or content_related_type eq 'article' or content_related_type eq 'event' or content_related_type eq 'campaign'}">
-    <mm:relatednodescontainer role="related" type="url" searchdirs="destination">
-      <mm:size>
-        <mm:isgreaterthan value="0">
-          <div class="content-related row" id="links">
-            <div class="col-md-2"><!-- empty --></div>
-            <div class="col-md-8">
-              <h4 class="content-related__title">Links</h4>
-              <ul class="content-related__list __links">
-              <mm:relatednodes>
-                <li>
-                  <a href="${_node.url}"><mm:field name="title" /></a>
-                  <mm:field name="description"><mm:isnotempty>
-                    <span class="content-related__link-description"><mm:write /></span>
-                  </mm:isnotempty></mm:field>
-                </li>
-              </mm:relatednodes>
-              </ul>
+    <c:if test="${content_related_type ne 'url'}">
+      <mm:relatednodescontainer role="related" type="url" searchdirs="destination">
+        <mm:size>
+          <mm:isgreaterthan value="0">
+            <div class="content-related row" id="links">
+              <div class="col-md-2"><!-- empty --></div>
+              <div class="col-md-8">
+                <h4 class="content-related__title">Links</h4>
+                <ul class="content-related__list __links">
+                <mm:relatednodes>
+                  <li>
+                    <a href="${_node.url}"><mm:field name="title" /></a>
+                    <mm:field name="description"><mm:isnotempty>
+                      <span class="content-related__link-description"><mm:write /></span>
+                    </mm:isnotempty></mm:field>
+                  </li>
+                </mm:relatednodes>
+                </ul>
+              </div>
+              <div class="col-md-2"><!-- empty --></div>
             </div>
-            <div class="col-md-2"><!-- empty --></div>
-          </div>
-        </mm:isgreaterthan>
-      </mm:size>
-    </mm:relatednodescontainer>
+          </mm:isgreaterthan>
+        </mm:size>
+      </mm:relatednodescontainer>
     </c:if>
 
     <!-- files -->
-    <c:if test="${content_related_type eq 'person' or content_related_type eq 'video' or content_related_type eq 'content' or content_related_type eq 'article' or content_related_type eq 'event' or content_related_type eq 'campaign'}">
-    <mm:relatednodescontainer role="related" type="file" searchdirs="destination">
-      <mm:size>
-        <mm:isgreaterthan value="0">
-          <div class="row content-related" id="files">
-            <div class="col-md-2"><!-- empty --></div>
-            <div class="col-md-8">
-              <h4 class="content-related__title">Files</h4>
-              <ul class="content-related__list __files">
-              <mm:relatednodes>
-                <mm:attachment>
-                  <li>
-                    <a href="${_}"><mm:field name="title" /></a>
-                    <span class="content-related__link-description"><mm:field name="filename" />, <mm:field name="size" escape="myfilesize" /></span>
-                  </li>
-                </mm:attachment>
-              </mm:relatednodes>
-              </ul>
+    <c:if test="${content_related_type ne 'file'}">
+      <mm:relatednodescontainer role="related" type="file" searchdirs="destination">
+        <mm:size>
+          <mm:isgreaterthan value="0">
+            <div class="row content-related" id="files">
+              <div class="col-md-2"><!-- empty --></div>
+              <div class="col-md-8">
+                <h4 class="content-related__title">Files</h4>
+                <ul class="content-related__list __files">
+                <mm:relatednodes>
+                  <mm:attachment>
+                    <li>
+                      <a href="${_}"><mm:field name="title" /></a>
+                      <span class="content-related__link-description"><mm:field name="filename" />, <mm:field name="size" escape="myfilesize" /></span>
+                    </li>
+                  </mm:attachment>
+                </mm:relatednodes>
+                </ul>
+              </div>
+              <div class="col-md-2"><!-- empty --></div>
             </div>
-            <div class="col-md-2"><!-- empty --></div>
-          </div>
-        </mm:isgreaterthan>
-      </mm:size>
-    </mm:relatednodescontainer>
+          </mm:isgreaterthan>
+        </mm:size>
+      </mm:relatednodescontainer>
     </c:if>
 
     <!-- video -->
-    <c:if test="${content_related_type eq 'person' or content_related_type eq 'content' or content_related_type eq 'article' or content_related_type eq 'event' or content_related_type eq 'campaign'}">
-    <mm:relatednodescontainer role="related" type="video" searchdirs="destination">
-      <mm:size>
-        <mm:isgreaterthan value="0">
-          <div class="content-related row" id="videos">
-            <div class="col-md-10 col-md-offset-2"> 
-              <h4 class="content-related__title __video">Video</h4>
+    <c:if test="${content_related_type ne 'video'}">
+      <mm:relatednodescontainer role="related" type="video" searchdirs="destination">
+        <mm:size>
+          <mm:isgreaterthan value="0">
+            <div class="content-related row" id="videos">
+              <div class="col-md-10 col-md-offset-2"> 
+                <h4 class="content-related__title __video">Video</h4>
+              </div>
             </div>
-          </div>
-          <div class="content-related row">
-            <div class="col-md-11 col-md-offset-1">
-              <ul class="content-related__list __video">
-                <mm:relatednodes>
-                  <mm:link page="media">
-                    <mm:frameworkparam name="component">tmf</mm:frameworkparam>
-                    <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
-                    <li>
-                      <a href="${_}" class="content-related__image">
-                        <mm:relatednodes type="picture" max="1">
-                          <mm:import id="image" reset="true"><mm:image mode="url" width="200" height="150" /></mm:import>
-                        </mm:relatednodes>
-                        <mm:notpresent referid="image">
-                          <mm:import id="image" reset="true">${mm:link('/style/images/video-003.gif')}</mm:import>
-                        </mm:notpresent>
-                        <div class="content-related__image-bg" style="background-image:url(${image})"><!-- empty --></div>
-                        <span><mm:field name="title" escape="inline" /></span>
-                      </a>
-                    </li>
-                  </mm:link>
-                </mm:relatednodes>
-              </ul>
+            <div class="content-related row">
+              <div class="col-md-11 col-md-offset-1">
+                <ul class="content-related__list __video">
+                  <mm:relatednodes>
+                    <mm:link page="media">
+                      <mm:frameworkparam name="component">tmf</mm:frameworkparam>
+                      <mm:frameworkparam name="n">${_node}</mm:frameworkparam>
+                      <li>
+                        <a href="${_}" class="content-related__image">
+                          <mm:relatednodes type="picture" max="1">
+                            <mm:import id="image" reset="true"><mm:image mode="url" width="200" height="150" /></mm:import>
+                          </mm:relatednodes>
+                          <mm:notpresent referid="image">
+                            <mm:import id="image" reset="true">${mm:link('/style/images/video-003.gif')}</mm:import>
+                          </mm:notpresent>
+                          <div class="content-related__image-bg" style="background-image:url(${image})"><!-- empty --></div>
+                          <span><mm:field name="title" escape="inline" /></span>
+                        </a>
+                      </li>
+                    </mm:link>
+                  </mm:relatednodes>
+                </ul>
+              </div>
             </div>
-          </div>
-        </mm:isgreaterthan>
-      </mm:size>
-    </mm:relatednodescontainer>
+          </mm:isgreaterthan>
+        </mm:size>
+      </mm:relatednodescontainer>
     </c:if>
 
     <!-- picture: a picture has no posrel to other pictures -->
