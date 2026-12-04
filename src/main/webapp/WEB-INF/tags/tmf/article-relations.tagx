@@ -18,7 +18,7 @@
       <div class="ArticleLeftLine"><!-- empty --></div>
 
       <div class="ArticleLinksLabel first">
-        <img src="${mm:link('/style/images/labels/tags.png')}" alt="Tags" />
+        <img src="${mm:link('/styles/images/labels/tags.png')}" alt="Tags" />
       </div>
       
       <!-- keywords -->
@@ -38,7 +38,7 @@
       </mm:relatednodescontainer>
 
       <div class='ArticleLinksLabel'>
-        <img src="${mm:link('/style/images/labels/links.gif')}" alt="Links" />
+        <img src="${mm:link('/styles/images/labels/links.gif')}" alt="Links" />
       </div>
       
       <!-- video -->
@@ -53,10 +53,10 @@
                 <mm:relatednodes type="picture" max="1">
                   <mm:import id="pic" reset="true">ok</mm:import>
                   <mm:image mode="img" width="100" />
-                  <img src="${mm:link('/style/images/play_small.png')}" class="playIcon" /><br />
+                  <img src="${mm:link('/styles/images/play_small.png')}" class="playIcon" /><br />
                 </mm:relatednodes>
                 <mm:notpresent referid="pic">
-                  <img src="${mm:link('/style/images/video-003.gif')}" alt="${_node.title}" width="100"  />
+                  <img src="${mm:link('/styles/images/video-003.gif')}" alt="${_node.title}" width="100"  />
                 </mm:notpresent>
                 <mm:field name="title" />
               </a>
@@ -156,7 +156,7 @@
       </mm:relatednodescontainer> 	
     
       <div class="ArticleLinksLabel">
-          <img src="${mm:link('/style/images/labels/share.gif')}" alt="Share" />
+          <img src="${mm:link('/styles/images/labels/share.gif')}" alt="Share" />
       </div>
       <div class="tmf_addthis">
       <h5>share</h5>	
@@ -174,7 +174,7 @@
           <a class="addthis_button_more"> more</a><br /><br />      
       </div>
       <div class="clearBoth"><!-- empty --></div>
-      <img alt="X" src="${mm:link('/style/images/x.gif')}" />
+      <img alt="X" src="${mm:link('/styles/images/x.gif')}" />
       <script type="text/javascript">var addthis_config = {"data_track_clickback":true};</script>
       <script type="text/javascript" src="http://s7.addthis.com/js/250/addthis_widget.js#pubid=ra-4dac50ed7378a87b"><!-- empty --></script>
       <!-- AddThis Button END -->

@@ -53,10 +53,10 @@
            <mm:relatednodes type="picture" max="1">
              <mm:import id="pic" reset="true">ok</mm:import>
              <mm:image mode="img" width="100" />
-             <img src="${mm:link('/style/images/play_small.png')}" class="playIcon" /><br />
+             <img src="${mm:link('/styles/images/play_small.png')}" class="playIcon" /><br />
            </mm:relatednodes>
            <mm:notpresent referid="pic">
-			 <img src="${mm:link('/style/images/video-003.gif')}" alt="${_node.title}" width="100"  />
+			 <img src="${mm:link('/styles/images/video-003.gif')}" alt="${_node.title}" width="100"  />
            </mm:notpresent>
            <mm:field name="title" />
          </a>

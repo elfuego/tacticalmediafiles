@@ -17,7 +17,7 @@
     <div class="clearBoth"><!-- empty --></div>
     <div class="ArticleSpacer"><!-- empty --></div>
     <div class="ArticleTMFLogo">
-      <a href="${mm:link('/')}"><img src="${mm:link('/style/images/tmf-logo.gif')}" alt="Tactical Media Files" width="195" height="121" /></a> 
+      <a href="${mm:link('/')}"><img src="${mm:link('/styles/images/tmf-logo.gif')}" alt="Tactical Media Files" width="195" height="121" /></a> 
     </div>
 
     <!-- Article Title -->

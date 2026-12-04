@@ -13,13 +13,13 @@
     <!-- Search -->
     <div class="TopSearchContainer">
         <div class="TopSearchLabel">
-		  <img src="${mm:link('/style/images/labels/search.png')}" alt="Search" class="SearchLabel" />
+		  <img src="${mm:link('/styles/images/labels/search.png')}" alt="Search" class="SearchLabel" />
         </div>
     
         <div class="TopSearchForm">
             <form class="searchform" id="searchform" action="${mm:link('/search')}" method="post">
                 <input type="text" name="q" value="${q}" class="SearchInputSmall" />
-                <img id="searchbuttongo" src="${mm:link('/style/images/go.png')}" alt="Go" style="vertical-align:bottom;" />
+                <img id="searchbuttongo" src="${mm:link('/styles/images/go.png')}" alt="Go" style="vertical-align:bottom;" />
                 <span class="searchtexts">Criterium</span>
                 <select name="type" class="searchfor">
 				  <option value="all">all</option>

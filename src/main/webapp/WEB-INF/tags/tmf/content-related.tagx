@@ -297,7 +297,7 @@
                             <mm:import id="image" reset="true"><mm:image mode="url" width="200" height="150" /></mm:import>
                           </mm:relatednodes>
                           <mm:notpresent referid="image">
-                            <mm:import id="image" reset="true">${mm:link('/style/images/video-003.gif')}</mm:import>
+                            <mm:import id="image" reset="true">${mm:link('/styles/images/video-003.gif')}</mm:import>
                           </mm:notpresent>
                           <div class="content-related__image-bg" style="background-image:url(${image})"><!-- empty --></div>
                           <span><mm:field name="title" escape="inline" /></span>

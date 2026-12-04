@@ -44,7 +44,7 @@
         </article>
       </c:when>
       <c:when test="${typ eq 'video'}">
-        <mm:import id="pict" reset="true">${mm:link('/style/images/video-003.gif')}</mm:import>
+        <mm:import id="pict" reset="true">${mm:link('/styles/images/video-003.gif')}</mm:import>
         <mm:relatednodescontainer type="picture" role="posrel">
           <mm:maxnumber value="1" />
           <mm:relatednodes>

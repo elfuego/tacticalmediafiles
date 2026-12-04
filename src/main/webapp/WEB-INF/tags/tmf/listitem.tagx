@@ -23,7 +23,7 @@
             <div class="content-type">Video</div>
             <h2 class="listitem-title"><a href="${_}"><mm:field name="title" escape="inline" /></a></h2>
           
-            <mm:import id="image" reset="true">${mm:link('/style/images/video-003.gif')}</mm:import>
+            <mm:import id="image" reset="true">${mm:link('/styles/images/video-003.gif')}</mm:import>
             <mm:relatednodes type="picture" max="1">
               <mm:import id="image" reset="true"><mm:image mode="url" width="640" height="360" crop="middle" /></mm:import>
             </mm:relatednodes>

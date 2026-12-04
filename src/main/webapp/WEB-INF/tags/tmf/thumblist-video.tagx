@@ -32,7 +32,7 @@
                 <!-- <img src=""  alt='<mm:field name="title" />' width="150" height="100" /> -->
               </mm:relatednodes>
               <mm:isempty referid="pic">
-                <img src="${mm:link('/style/images/video-003.gif')}" alt="${_node.title}" width="150" height="100" />
+                <img src="${mm:link('/styles/images/video-003.gif')}" alt="${_node.title}" width="150" height="100" />
               </mm:isempty>
             </a>
             <div class="title"> <mm:field name="title" escape="inline" /> </div>
