@@ -138,7 +138,7 @@ import './carousel';
     /* Video player */
     const players = new Map();
     document.querySelectorAll('video, audio').forEach(function (el) {
-        players.set(el, new OIPlayer(el, { controls: 'dark top' }));
+        players.set(el, new OIPlayer(el, { controls: 'dark top', width: '100%', height: 'auto' }));
     });
 
     const playBtn = document.querySelector('a.__play');

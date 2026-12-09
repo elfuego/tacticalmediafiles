@@ -46,7 +46,7 @@
       <mm:node referid="media">
         <article>
           <header>
-            <div class="container __video">
+            <div class="container container__video">
               <div class="row">
                 <div class="col-md-10 col-md-offset-1">
                   <div class="video">
