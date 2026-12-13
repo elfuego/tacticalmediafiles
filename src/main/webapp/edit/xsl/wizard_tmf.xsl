@@ -22,6 +22,14 @@
 
   <xsl:import href="xsl/wizard.xsl"/>
 
+  <!-- TinyMCE requires standards mode -->
+  <xsl:output
+    method="html"
+    encoding="utf-8"
+    omit-xml-declaration="yes"
+    indent="no"
+    doctype-system="about:legacy-compat" />
+
   <!-- ================================================================================
     The following things can be overriden to customize the appearance of wizard
     ================================================================================ -->
@@ -34,51 +42,32 @@
 
   <xsl:template name="javascript-html">
     <xsl:call-template name="tmfstyle" />
-    <script type="text/javascript" src="../../../tiny_mce/tiny_mce.js">
+    <script type="text/javascript" src="../../../tinymce/tinymce.min.js">
       <xsl:comment>help IE</xsl:comment>
     </script>
     <script type="text/javascript">
           <xsl:text disable-output-escaping="yes">
             <![CDATA[
-function mmbaseOnChangeHandler(inst) {
-    inst.save();
-    validator.validate(inst.getElement());
-}
-// possible extra buttons: help, flash
-tinyMCE.init({
-    mode: "textareas",
-    editor_selector : "htmlarea",
-    language: "en",
-    content_css: "../../../../edit/css/tiny_mce.css",
-    theme : "advanced",
-    theme_advanced_blockformats : "p,pre,blockquote,h1,h2,h3,h4,h5,h6,div,dt,dd,code,samp", // enable button 'formatselect'
-    extended_valid_elements : "video[controls|src|width|height|poster|class],audio[controls|src|width|height|poster|class],source[type|src]"
-  +"embed[src|width|height|quality|pluginspace|type,"
-  +"object[archive|border|class|classid"
-  +"|codebase|codetype|data|declare|dir<ltr?rtl|height|id|lang|name"
-  +"|onclick|ondblclick|onkeydown|onkeypress|onkeyup|onmousedown|onmousemove"
-  +"|onmouseout|onmouseover|onmouseup|standby|tabindex|title|type|usemap"
-  +"|width],"
-  +"param[id|name|type|value|valuetype<DATA?OBJECT?REF]",
-    // plugins : "flash,table,fullscreen,xhtmlxtras",
-    plugins : "fullscreen,xhtmlxtras",
-    entity_encoding: "raw",
-    relative_urls : false,
-    forced_root_block : false,
-    convert_newlines_to_brs: false,
-    force_br_newlines: false,
-    force_p_newlines: true,
-    theme_advanced_toolbar_align : "left",
-    theme_advanced_path_location : "bottom",
-    theme_advanced_toolbar_location : "top",
-    theme_advanced_buttons1 : "formatselect,bold,italic,separator,bullist,numlist,separator,abbr,acronym,separator,sub,sup,separator,link,unlink,separator,cleanup,code,charmap,separator,fullscreen",
-    theme_advanced_buttons2 : "",
-    theme_advanced_buttons3 : "",
-    flash_wmode : "transparent",
-    flash_quality : "high",
-    flash_menu : "false",
-    onchange_callback : "mmbaseOnChangeHandler"
-
+tinymce.init({
+    selector: 'textarea.htmlarea',
+    content_css: '../../../../edit/css/tiny_mce.css',
+    plugins: ['code'],
+    toolbar: 'undo redo | formatselect | bold italic | code',
+    block_formats: 'Paragraph=p; Header 1=h1; Header 2=h2; Header 3=h3; Header 4=h4; Blockquote=blockquote; Pre=pre',
+    extended_valid_elements: 'video[controls|src|width|height|poster|class],audio[controls|src|width|height|poster|class],source[type|src]',
+    entity_encoding: 'raw',
+    relative_urls: false,
+    forced_root_block: 'p',
+    branding: false,
+    menubar: false,
+    setup: function (editor) {
+        editor.on('change input blur', function () {
+            editor.save();
+            if (typeof validator !== 'undefined') {
+                validator.validate(editor.getElement());
+            }
+        });
+    }
 });
           ]]></xsl:text>
     </script>
