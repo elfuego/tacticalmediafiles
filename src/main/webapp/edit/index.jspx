@@ -20,8 +20,7 @@
     div.pager > a,
     div.pager > strong { margin-right: 8px; }
   </style>
-  <link rel="stylesheet" type="text/css" href="${mm:link('/styles/css/tmf.css')}" />
-  <link rel="stylesheet" type="text/css" href="${mm:link('/styles/css/tmf2.css')}" />
+  <link rel="stylesheet" type="text/css" href="${mm:link('/edit/css/edit.css')}" />
   <link rel="icon" href="${mm:link('/favicon.ico')}" type="image/x-icon" />
   <link rel="shortcut icon" href="${mm:link('/favicon.ico')}" type="image/x-icon" />
   <style type="text/css">
