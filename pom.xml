@@ -79,6 +79,7 @@
         <version>3.5.1</version>
         <configuration>
           <archiveClasses>true</archiveClasses>
+          <packagingExcludes>mmbase/tiny_mce/**</packagingExcludes>
           <archive>
             <manifest>
               <addClasspath>true</addClasspath>
