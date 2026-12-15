@@ -38,7 +38,6 @@
   
   <xsl:template name="tmfstyle">
     <link rel="stylesheet" type="text/css" href="{$ew_context}/edit/css/edit.css" />
-    <style type="text/css">body { zoom: 1.4; }</style>
   </xsl:template>
 
   <xsl:template name="javascript-html">
