@@ -70,8 +70,7 @@ tinymce.init({
     }
 });
 
-// Overrides editwizard.jsp: in standards mode a unitless style.height is ignored,
-// leaving #editform unbounded while body has overflow: hidden.
+// Overrides editwizard.jsp
 function resizeEditTable() {
     var editform = document.getElementById("editform");
     var buttonbar = document.getElementById("commandbuttonbar");
