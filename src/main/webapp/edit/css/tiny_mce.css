@@ -9,8 +9,8 @@ body#tinymce.mce-content-body td
 {
 	background-color: #fff;
 	font-family: Helvetica, sans-serif;
-	font-size: 0.85em;
-	line-height: 1.5em;
+	font-size: 1em;
+	line-height: 1.5;
 	color: #555;
 }
 
@@ -38,7 +38,7 @@ body#tinymce.mce-content-body h2 { font-size: 1.6em; }
 body#tinymce.mce-content-body h3 { font-size: 1.4em; }
 body#tinymce.mce-content-body h4
 {
-	font-size: 1.05em;
+	font-size: 1.1em;
 	color: #777;
 }
 
