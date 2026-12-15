@@ -25,7 +25,11 @@
       padding: 2px;
       font-size: 1.1em;
   }
-  input.submit { width: auto; }
+  input.submit {
+    padding: 0 1rem;
+    height: 2rem;
+    width: auto;
+  }
   .err
   {
       font-size: 1.1em;
