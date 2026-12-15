@@ -62,6 +62,7 @@ tinymce.init({
     menubar: false,
     setup: function (editor) {
         editor.on('change input blur', function () {
+            if (!editor.isDirty()) return;
             editor.save();
             if (typeof validator !== 'undefined') {
                 validator.validate(editor.getElement());
