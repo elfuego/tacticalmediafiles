@@ -34,11 +34,11 @@ h1, h2, h3
 	clear: both;
 }
 
-body#tinymce.mce-content-body h2 { font-size: 1.6em; }
-body#tinymce.mce-content-body h3 { font-size: 1.4em; }
+body#tinymce.mce-content-body h2 { font-size: 1.8em; }
+body#tinymce.mce-content-body h3 { font-size: 1.6em; }
 body#tinymce.mce-content-body h4
 {
-	font-size: 1.1em;
+	font-size: 1.2em;
 	color: #777;
 }
 

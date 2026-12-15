@@ -53,7 +53,7 @@ tinymce.init({
     content_css: '../../../../edit/css/tiny_mce.css',
     plugins: ['code', 'link', 'lists', 'fullscreen'],
     toolbar: 'undo redo | formatselect | bold italic | bullist numlist | link unlink | code | fullscreen',
-    block_formats: 'Paragraph=p; Header 1=h1; Header 2=h2; Header 3=h3; Header 4=h4; Blockquote=blockquote; Pre=pre',
+    block_formats: 'Paragraph=p; Header 2=h2; Header 3=h3; Header 4=h4; Header 5=h5; Header 6=h6; Blockquote=blockquote; Pre=pre',
     extended_valid_elements: 'video[controls|src|width|height|poster|class],audio[controls|src|width|height|poster|class],source[type|src]',
     entity_encoding: 'raw',
     relative_urls: false,
