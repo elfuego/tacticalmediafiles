@@ -8,3 +8,11 @@ table.head, table.body {
     border: 1px solid #ccc;
 }
 td.field { white-space: normal; }
+
+body, body * { font-size: 16px !important; }
+h1 { font-size: 24px !important; }
+div.buttonscontent a {
+    font-size: 20px !important;
+    display: inline-block;
+    padding: 6px 12px;
+}

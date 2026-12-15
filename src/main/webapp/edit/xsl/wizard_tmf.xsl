@@ -69,6 +69,17 @@ tinymce.init({
         });
     }
 });
+
+// Overrides editwizard.jsp: in standards mode a unitless style.height is ignored,
+// leaving #editform unbounded while body has overflow: hidden.
+function resizeEditTable() {
+    var editform = document.getElementById("editform");
+    var buttonbar = document.getElementById("commandbuttonbar");
+    if (!editform || !buttonbar) return;
+    var top = editform.getBoundingClientRect().top + window.pageYOffset;
+    var height = window.innerHeight - top - buttonbar.offsetHeight;
+    editform.style.height = Math.max(height, 100) + "px";
+}
           ]]></xsl:text>
     </script>
   </xsl:template>
