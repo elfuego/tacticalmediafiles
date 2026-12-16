@@ -108,7 +108,8 @@
             <tmf:overlay />
           
           </div>
-          <script src="${mm:link('/styles/js/main.js')}"><!-- empty --></script>
+          <tmf:asset path="/styles/js/main.js" var="mainJs" />
+          <script src="${mainJs}"><!-- empty --></script>
         </body>
       </html>
     </mm:cloud>
