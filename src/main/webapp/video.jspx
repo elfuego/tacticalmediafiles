@@ -55,6 +55,10 @@
                       <mm:relatednodes type="picture" max="1">
                         <mm:import id="poster"><mm:image width="480" height="270" crop="middle" /></mm:import>
                       </mm:relatednodes>
+                      <c:if test="${empty poster}">
+                        <mm:import id="poster" reset="true">${mm:link('/styles/images/video-3.gif')}</mm:import>
+                      </c:if>
+
                       <mm:relatednodescontainer type="mediafragments" role="related" searchdirs="destination">
                         <mm:maxnumber value="1" />
                         <mm:relatednodes>

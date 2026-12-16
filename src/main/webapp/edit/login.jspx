@@ -10,8 +10,7 @@
 <head>
   <title>TMF editors - Login</title>
   
-  <link href="${mm:link('/styles/css/tmf.css')}" rel="stylesheet" type="text/css" />
-  <link href="${mm:link('/styles/css/tmf2.css')}" rel="stylesheet" type="text/css" />
+  <link href="${mm:link('/edit/css/edit.css')}" rel="stylesheet" type="text/css" />
   <link href="${mm:link('/favicon.ico')}" rel="shortcut icon" />
 <style type="text/css">
   .login { margin-left: 80px; }
@@ -26,7 +25,11 @@
       padding: 2px;
       font-size: 1.1em;
   }
-  input.submit { width: auto; }
+  input.submit {
+    padding: 0 1rem;
+    height: 2rem;
+    width: auto;
+  }
   .err
   {
       font-size: 1.1em;

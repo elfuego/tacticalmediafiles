@@ -3,7 +3,7 @@
   <xsl:import href="ew:xsl/list.xsl"/>
 
   <xsl:template name="tmfstyle">
-    <link rel="stylesheet" type="text/css" href="{$templatedir}/edit/css/edit.css" />
+    <link rel="stylesheet" type="text/css" href="{$ew_context}/edit/css/edit.css" />
   </xsl:template>
   
   <xsl:template match="list">
