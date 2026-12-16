@@ -2,6 +2,7 @@
     version="2.0"
     xmlns:c="http://java.sun.com/jsp/jstl/core"
     xmlns:jsp="http://java.sun.com/JSP/Page"
+    xmlns:tmf="urn:jsptagdir:/WEB-INF/tags/tmf"
     xmlns:mm="http://www.mmbase.org/mmbase-taglib-2.0"
     >
   <jsp:directive.tag
@@ -26,7 +27,8 @@
         <link rel="apple-touch-icon" sizes="152x152" href="${mm:link('/apple-touch-icon.png')}" />
         <link rel="icon" type="image/png" href="${mm:link('/favicon-32x32.png')}" sizes="32x32" />
         <link rel="icon" type="image/png" href="${mm:link('/favicon-16x16.png')}" sizes="16x16" />
-        <link href="${mm:link('/styles/css/styles.css')}" rel="stylesheet" type="text/css" />
+        <tmf:asset path="/styles/css/styles.css" var="stylesCss" />
+        <link href="${stylesCss}" rel="stylesheet" type="text/css" />
         
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />

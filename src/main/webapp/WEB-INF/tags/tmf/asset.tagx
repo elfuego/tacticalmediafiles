@@ -1,0 +1,25 @@
+<jsp:root
+    version="2.0"
+    xmlns:c="http://java.sun.com/jsp/jstl/core"
+    xmlns:jsp="http://java.sun.com/JSP/Page"
+    xmlns:mm="http://www.mmbase.org/mmbase-taglib-2.0"
+    >
+  <jsp:directive.tag
+      display-name="asset"
+      description="Link to a static asset with its last-modified time appended, so browsers and CDN fetch it anew after a deploy"
+      />
+  <jsp:directive.attribute name="path" required="true"
+      description="Path of the asset relative to the webapp root, e.g. /styles/js/main.js"
+      />
+  <jsp:directive.attribute name="var" required="true" rtexprvalue="false"
+      description="Name of the request attribute to store the versioned link in"
+      />
+  <c:set var="assetLink" value="${mm:link(path)}" />
+  <jsp:scriptlet><![CDATA[
+    String realPath = application.getRealPath((String) jspContext.getAttribute("path"));
+    long modified = realPath == null ? 0L : new java.io.File(realPath).lastModified();
+    String version = modified > 0L ? "?v=" + modified : "";
+    request.setAttribute((String) jspContext.getAttribute("var"),
+        jspContext.getAttribute("assetLink") + version);
+  ]]></jsp:scriptlet>
+</jsp:root>
